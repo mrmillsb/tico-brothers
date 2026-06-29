@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tico Brothers Sport Fishing | Santa Teresa, Costa Rica</title>
+  <meta name="description" content="Experience the thrill of the sport fishing adventure in the breathtaking paradise of Costa Rica! Our diverse range of tours offers something for every adventurer." />
+  <link rel="icon" href="assets/logos/Tico-Brothers-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────────── -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav-logo" aria-label="Tico Brothers home">
+        <img src="assets/logos/Tico-Brothers-logo-website.png" alt="Tico Brothers" height="60" />
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#tours">Tours</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#captains">Meet the Brothers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta"><a href="#book" class="btn btn-primary">Book Now!</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ─── HERO ─────────────────────────────────────────────────────── -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-media" aria-hidden="true">
+        <!-- video slot: swap in a self-hosted <video> here when ready -->
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <h1 class="hero-headline">Explore with us</h1>
+        <p class="hero-sub">Experience the thrill of the sport fishing adventure in the breathtaking paradise of Costa Rica! Our diverse range of tours offers something for every adventurer, whether you're seeking the adrenaline rush of reeling in a big catch</p>
+        <div class="hero-actions">
+          <a href="#tours" class="btn btn-ghost btn-lg">More info</a>
+          <a href="#book" class="btn btn-primary btn-lg">Book Now!</a>
+        </div>
+      </div>
+
+      <a href="#tours" class="hero-scroll" aria-label="Scroll down">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ─── TOURS ─────────────────────────────────────────────────────── -->
+    <section class="tours reveal" id="tours" aria-labelledby="tours-heading">
+      <div class="container">
+        <div class="tours-grid">
+
+          <article class="tour-card" id="fishing">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-fishing-01.jpg" alt="Sport fishing off Santa Teresa, Costa Rica" loading="lazy" />
+              <span class="tour-badge">Flagship</span>
+            </div>
+            <div class="tour-card-body">
+              <h3>Sport Fishing</h3>
+              <p>Cast your line into some of the richest fishing grounds in the world with our expertly guided fishing tours</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card" id="surf-lessons">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-surf-trips-01.jpg" alt="Surf lessons on a Costa Rica beach" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Surf Lessons</h3>
+              <p>Whether you're a complete beginner or looking to refine your skills, our lessons will have you riding the waves with confidence</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card" id="surf-trips">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-surf-trips-02.jpg" alt="Surf trips along Costa Rica's legendary surf breaks" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Surf Trips</h3>
+              <p>Catch the perfect wave along Costa Rica's legendary surf breaks with our thrilling surfing tours</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card" id="snorkeling">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-snorkeling-01.jpg" alt="Snorkeling tour at Isla Tortuga, Costa Rica" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Snorkeling Tour</h3>
+              <p>Dive into the vibrant underwater world of Costa Rica's coral reefs and marine life with our snorkeling tours</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card" id="wildlife">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-marine-wildlife-watching-01.jpg" alt="Dolphins, whales and turtles watching tour in Costa Rica" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Marine Wildlife Watching</h3>
+              <p>Embark on an extraordinary journey through the pristine waters with our captivating dolphins, whales and turtles tours</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card" id="sunset">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-sunset-tours-01.jpg" alt="Sunset tour on the Pacific off Santa Teresa, Costa Rica" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Sunset Tours</h3>
+              <p>Prepare to be enchanted by the mesmerizing beauty of Costa Rica's stunning sunsets with our unforgettable Sunset Tours.</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-bioluminescence-tour-01.jpg" alt="Bioluminescence night tour in Costa Rica" loading="lazy" />
+              <span class="tour-badge tour-badge--alt">Night Tour</span>
+            </div>
+            <div class="tour-card-body">
+              <h3>Bioluminescence Tour</h3>
+              <p>Experience the magic of bioluminescence on our night-time tours. Watch in awe as the water lights up with the natural glow of bioluminescent organisms. This mesmerizing phenomenon is a must-see for anyone visiting our coastal paradise.</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <div class="tour-card-img-wrap">
+              <img src="assets/tours/tico-brothers-wakeboarding-01.jpg" alt="Wakeboarding tour in Costa Rica" loading="lazy" />
+            </div>
+            <div class="tour-card-body">
+              <h3>Wakeboarding Tour</h3>
+              <p>Feel the rush of adrenaline with our wakeboarding tours! Whether you're a seasoned pro or a first-timer, our experienced instructors will guide you through the basics and advanced techniques of wakeboarding.</p>
+              <a href="#book" class="btn btn-outline">Book Now!</a>
+            </div>
+          </article>
+
+        </div><!-- /.tours-grid -->
+      </div>
+    </section>
+
+    <!-- ─── ABOUT ──────────────────────────────────────────────────────── -->
+    <section class="about reveal" id="about" aria-labelledby="about-heading">
+      <div class="container about-inner">
+        <div class="about-img">
+          <img src="assets/backgrounds/tico-brothers-bg.jpg" alt="Tico Brothers out on the water in Costa Rica" loading="lazy" />
+        </div>
+        <div class="about-text">
+          <h2 id="about-heading">About Us</h2>
+          <p>Tico Brothers Sport Fishing is dedicated to making your experience here in Costa Rica one of your most memorable. Mikey and Swen Zaugg, co-founders of Tico Brother Sport Fishing, are fishermen, surfers, divers and overall watermen who have spent their entire lives on the shores of Costa Rica. The water here is, literally, our backyard so you can count on our knowledge and expertise. We speak English, Spanish, Swiss-German, and German. Whether you're looking for a serious fishing trip or simply wanting to trip for the family, come here to meet your needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── WHY CHOOSE US ─────────────────────────────────────────────── -->
+    <section class="why-us reveal" id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <h2 id="why-heading">Why Choose Us</h2>
+        </div>
+
+        <div class="why-grid-numbered">
+
+          <div class="why-item">
+            <div class="why-item-img">
+              <img src="assets/tours/tico-brothers-Why-Choose-Us-001.jpg" alt="Experienced guides on a Tico Brothers tour" loading="lazy" />
+            </div>
+            <div class="why-item-text">
+              <span class="why-number">01</span>
+              <h3>Experienced Guides</h3>
+              <p>Our knowledgeable guides are passionate about sharing the beauty and excitement of Costa Rica's natural wonders.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-item-img">
+              <img src="assets/tours/tico-brothers-Why-Choose-Us-002.jpg" alt="Safety first on every Tico Brothers tour" loading="lazy" />
+            </div>
+            <div class="why-item-text">
+              <span class="why-number">02</span>
+              <h3>Safety First</h3>
+              <p>Your safety is our top priority, and we adhere to the highest safety standards to ensure a worry-free adventure.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-item-img">
+              <img src="assets/tours/tico-brothers-Why-Choose-Us-003.jpg" alt="Eco-friendly practices on Tico Brothers tours" loading="lazy" />
+            </div>
+            <div class="why-item-text">
+              <span class="why-number">03</span>
+              <h3>Eco-Friendly Practices</h3>
+              <p>We are committed to responsible tourism and conservation efforts to protect Costa Rica's pristine environment for future generations.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-item-img">
+              <img src="assets/tours/tico-brothers-Why-Choose-Us-004.jpg" alt="Customized experiences for every guest" loading="lazy" />
+            </div>
+            <div class="why-item-text">
+              <span class="why-number">04</span>
+              <h3>Customized Experiences</h3>
+              <p>We offer personalized tours tailored to your interests and skill level, ensuring an unforgettable adventure that's perfect for you.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CAPTAINS ──────────────────────────────────────────────────── -->
+    <section class="captains reveal" id="captains" aria-labelledby="captains-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="captains-heading">Meet the Brothers</h2>
+        </div>
+
+        <div class="captains-grid">
+          <div class="captain-card">
+            <div class="captain-photo">
+              <img src="assets/team/Tico-Brothers-Team-Captain-Swen.jpg" alt="Captain Swen Zaugg, co-founder of Tico Brothers Sport Fishing" loading="lazy" />
+            </div>
+            <div class="captain-info">
+              <h3>Captain Swen</h3>
+              <p class="captain-title">Surfer, fisherman, adventurer</p>
+              <p>Swen is a professional surfer who has been pursuing his passion for surfing, fishing, and motocross since he was old enough to walk. When he's not traveling around the world to the best surf breaks he's still out on the water back at his home in Malpais, Costa Rica to provide amazing tours to all of you. With an endless smile and sense of adventure, Captain Swen will provide you with a memorable experience out on the water.</p>
+            </div>
+          </div>
+
+          <div class="captain-card">
+            <div class="captain-photo">
+              <img src="assets/team/Tico-Brothers-Team-Captain-Mikey.jpg" alt="Captain Mikey Zaugg, co-founder of Tico Brothers Sport Fishing" loading="lazy" />
+            </div>
+            <div class="captain-info">
+              <h3>Captain Mikey</h3>
+              <p class="captain-title">Surfer, Fisherman, chef, guide</p>
+              <p>Mikey is a professional surfer who has been playing in and around the water here in Malpais since he was born. In his free time, you'll find him running his own restaurant, leading ATV tours and teaching surf lessons. With years of experience fishing and surfing around the world, the ocean is home for Mikey. With his tan-skin as evidence, Mikey was destined to be outside for a living and leading these boating tours for you all brings him great joy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── GALLERY ───────────────────────────────────────────────────── -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="gallery-heading">Gallery</h2>
+        </div>
+      </div>
+
+      <div class="gallery-grid" role="list">
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-1.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-2.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-3.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-4.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-5.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-6.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-7.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-8.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-9.jpg" alt="" loading="lazy" /></div>
+        <div role="listitem"><img src="assets/gallery/Tico-Brothers-gallery-01-10.jpg" alt="" loading="lazy" /></div>
+      </div>
+    </section>
+
+    <!-- ─── INSTAGRAM STRIP ───────────────────────────────────────────── -->
+    <section class="instagram" aria-labelledby="instagram-heading">
+      <div class="container instagram-header">
+        <h2 id="instagram-heading">Follow us on instagram</h2>
+        <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Follow us</a>
+      </div>
+
+      <div class="container">
+        <div class="instagram-swipe-hint" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Swipe to see more
+        </div>
+      </div>
+
+      <div class="instagram-strip">
+        <div class="instagram-strip-inner">
+          <img src="assets/instagram/Tico-brothers-instagram_0000_WhatsApp-Image-2024-02-14-at-7.58.40-PM-1.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0001_WhatsApp-Image-2024-02-14-at-7.58.38-PM-1.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0002_WhatsApp-Image-2024-02-14-at-7.58.34-PM-1.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0003_WhatsApp-Image-2024-02-14-at-7.58.32-PM-2.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0004_WhatsApp-Image-2024-02-14-at-7.58.41-PM.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0005_Tico-Brothers-Fishing-18.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0006_Tico-Brothers-Fishing-16.jpg" alt="" aria-hidden="true" loading="lazy" />
+          <img src="assets/instagram/Tico-brothers-instagram_0007_Tico-Brothers-Fishing-11.jpg" alt="" aria-hidden="true" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── MAP LOCATIONS ───────────────────────────────────────────────── -->
+    <section class="locations" aria-labelledby="locations-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="locations-heading">Where to Find Us</h2>
+        </div>
+
+        <div class="locations-grid">
+
+          <div class="location-card">
+            <div class="location-card-header">
+              <h3>Tico Brothers Shop Location</h3>
+            </div>
+            <div class="location-map">
+              <iframe
+                data-src="https://maps.google.com/maps?q=Tico+Brothers+Surf+School+Las+Piedras+Road+Santa+Teresa+Costa+Rica&output=embed"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Tico Brothers Surf Shop location"
+              ></iframe>
+            </div>
+            <div class="location-card-footer">
+              <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=100071220813901" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://maps.google.com/maps?q=Tico+Brothers+Surf+School+Las+Piedras+Road+Santa+Teresa+Costa+Rica" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </a>
+              <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+              <a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.121a5.605 5.605 0 00-.08 6.101 5.606 5.606 0 004.76 2.647 5.58 5.58 0 003.424-1.17L12 18.24l1.933-1.893a5.58 5.58 0 003.424 1.17 5.606 5.606 0 004.76-2.647 5.605 5.605 0 00-.08-6.1L24 6.648h-4.36a13.573 13.573 0 00-7.634-2.353zM12 6.006a7.574 7.574 0 017.587 7.573A7.574 7.574 0 0112 21.152a7.574 7.574 0 01-7.587-7.573A7.574 7.574 0 0112 6.006zm-5.587 2.87a5.583 5.583 0 00-3.96 9.545 5.583 5.583 0 009.545-3.96 5.583 5.583 0 00-5.585-5.585zm11.174 0a5.583 5.583 0 00-5.585 5.585 5.583 5.583 0 009.545 3.96 5.583 5.583 0 00-3.96-9.545zM6.413 10.6a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zm11.174 0a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zM6.413 12.3a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zm11.174 0a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zM6.413 13.6a.873.873 0 110 1.746.873.873 0 010-1.746zm11.174 0a.873.873 0 110 1.746.873.873 0 010-1.746z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <div class="location-card-header">
+              <h3>Tico Brothers Fishing Location</h3>
+            </div>
+            <div class="location-map">
+              <iframe
+                data-src="https://maps.google.com/maps?q=Tico+Brothers+Fishing+Santa+Teresa+Costa+Rica&output=embed"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Tico Brothers Fishing location"
+              ></iframe>
+            </div>
+            <div class="location-card-footer">
+              <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=100071220813901" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://maps.google.com/maps?q=Tico+Brothers+Fishing+Santa+Teresa+Costa+Rica" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </a>
+              <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+              <a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.121a5.605 5.605 0 00-.08 6.101 5.606 5.606 0 004.76 2.647 5.58 5.58 0 003.424-1.17L12 18.24l1.933-1.893a5.58 5.58 0 003.424 1.17 5.606 5.606 0 004.76-2.647 5.605 5.605 0 00-.08-6.1L24 6.648h-4.36a13.573 13.573 0 00-7.634-2.353zM12 6.006a7.574 7.574 0 017.587 7.573A7.574 7.574 0 0112 21.152a7.574 7.574 0 01-7.587-7.573A7.574 7.574 0 0112 6.006zm-5.587 2.87a5.583 5.583 0 00-3.96 9.545 5.583 5.583 0 009.545-3.96 5.583 5.583 0 00-5.585-5.585zm11.174 0a5.583 5.583 0 00-5.585 5.585 5.583 5.583 0 009.545 3.96 5.583 5.583 0 00-3.96-9.545zM6.413 10.6a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zm11.174 0a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zM6.413 12.3a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zm11.174 0a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zM6.413 13.6a.873.873 0 110 1.746.873.873 0 010-1.746zm11.174 0a.873.873 0 110 1.746.873.873 0 010-1.746z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <div class="location-card-header">
+              <h3>Rusty Hook Tackle Shop</h3>
+            </div>
+            <div class="location-map">
+              <iframe
+                data-src="https://maps.google.com/maps?q=Rusty+Hook+Tackle+Shop+20+mts+norte+del+Mega+Super+Santa+Teresa+Costa+Rica&output=embed"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Rusty Hook Tackle Shop location"
+              ></iframe>
+            </div>
+            <div class="location-card-footer">
+              <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=100071220813901" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://maps.google.com/maps?q=Rusty+Hook+Tackle+Shop+Santa+Teresa+Costa+Rica" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </a>
+              <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+              <a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.121a5.605 5.605 0 00-.08 6.101 5.606 5.606 0 004.76 2.647 5.58 5.58 0 003.424-1.17L12 18.24l1.933-1.893a5.58 5.58 0 003.424 1.17 5.606 5.606 0 004.76-2.647 5.605 5.605 0 00-.08-6.1L24 6.648h-4.36a13.573 13.573 0 00-7.634-2.353zM12 6.006a7.574 7.574 0 017.587 7.573A7.574 7.574 0 0112 21.152a7.574 7.574 0 01-7.587-7.573A7.574 7.574 0 0112 6.006zm-5.587 2.87a5.583 5.583 0 00-3.96 9.545 5.583 5.583 0 009.545-3.96 5.583 5.583 0 00-5.585-5.585zm11.174 0a5.583 5.583 0 00-5.585 5.585 5.583 5.583 0 009.545 3.96 5.583 5.583 0 00-3.96-9.545zM6.413 10.6a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zm11.174 0a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zM6.413 12.3a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zm11.174 0a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zM6.413 13.6a.873.873 0 110 1.746.873.873 0 010-1.746zm11.174 0a.873.873 0 110 1.746.873.873 0 010-1.746z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── REVIEWS ───────────────────────────────────────────────────── -->
+    <section class="reviews reveal" aria-labelledby="reviews-heading">
+      <div class="container reviews-inner">
+        <div class="reviews-text">
+          <h2 id="reviews-heading">Your feedback is incredibly important to us as we strive to provide the best experience possible</h2>
+          <p class="reviews-sub">If you enjoyed your time with us, we would love to hear from you</p>
+          <p>Please take a moment to share your thoughts and rate your experience on Google Maps and TripAdvisor</p>
+          <div class="reviews-links">
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Maps</a>
+            <a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">TripAdvisor</a>
+          </div>
+        </div>
+        <div class="reviews-marlin" aria-hidden="true">
+          <img src="assets/logos/marlin_fish_.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTACT ───────────────────────────────────────────────────── -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="contact-heading">Where to Find Us</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-block">
+              <h3>Phone</h3>
+              <a href="tel:+50683411141">+506 8341-1141</a>
+              <a href="tel:+50683091117">+506 8309-1117</a>
+            </div>
+
+            <div class="contact-block">
+              <h3>Email</h3>
+              <a href="mailto:info@ticobrothers.com">info@ticobrothers.com</a>
+            </div>
+
+            <div class="contact-block">
+              <h3>Surf Shop Working Hours</h3>
+              <p>Monday - Friday: 7:00am-7:00pm<br />Saturday and Sunday: 7:00am-7:00pm</p>
+            </div>
+
+            <div class="contact-block">
+              <h3>Address</h3>
+              <p>Santa Teresa, Costa Rica</p>
+            </div>
+
+            <div class="contact-block">
+              <h3>Locations</h3>
+              <ul class="location-list" role="list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                  Tico Brothers Surf Shop
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                  Tico Brothers Fishing
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/></svg>
+                  Rusty Hook Tackle Shop
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=100071220813901" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+              <a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.121a5.605 5.605 0 00-.08 6.101 5.606 5.606 0 004.76 2.647 5.58 5.58 0 003.424-1.17L12 18.24l1.933-1.893a5.58 5.58 0 003.424 1.17 5.606 5.606 0 004.76-2.647 5.605 5.605 0 00-.08-6.1L24 6.648h-4.36a13.573 13.573 0 00-7.634-2.353zM12 6.006a7.574 7.574 0 017.587 7.573A7.574 7.574 0 0112 21.152a7.574 7.574 0 01-7.587-7.573A7.574 7.574 0 0112 6.006zm-5.587 2.87a5.583 5.583 0 00-3.96 9.545 5.583 5.583 0 009.545-3.96 5.583 5.583 0 00-5.585-5.585zm11.174 0a5.583 5.583 0 00-5.585 5.585 5.583 5.583 0 009.545 3.96 5.583 5.583 0 00-3.96-9.545zM6.413 10.6a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zm11.174 0a3.873 3.873 0 110 7.746 3.873 3.873 0 010-7.746zM6.413 12.3a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zm11.174 0a2.173 2.173 0 100 4.346 2.173 2.173 0 000-4.346zM6.413 13.6a.873.873 0 110 1.746.873.873 0 010-1.746zm11.174 0a.873.873 0 110 1.746.873.873 0 010-1.746z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-book" id="book">
+            <div class="book-card">
+              <h3>Book Now!</h3>
+              <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-block">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp
+              </a>
+              <a href="tel:+50683411141" class="btn btn-outline btn-lg btn-block">+506 8341-1141</a>
+              <a href="tel:+50683091117" class="btn btn-outline btn-lg btn-block">+506 8309-1117</a>
+              <a href="mailto:info@ticobrothers.com" class="btn btn-outline btn-lg btn-block">info@ticobrothers.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ───────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="assets/logos/Tico-Brothers-logo-website.png" alt="Tico Brothers" height="44" loading="lazy" />
+        <p>Our expertly curated fishing, surfing, and snorkeling tours promise an adventure-filled experience like no other</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <p class="footer-nav-label">Explore</p>
+        <ul role="list">
+          <li><a href="#fishing">Sport Fishing</a></li>
+          <li><a href="#surf-trips">Surf Trips</a></li>
+          <li><a href="#snorkeling">Snorkeling Tours</a></li>
+          <li><a href="#wildlife">Marine Wildlife Watching</a></li>
+          <li><a href="#sunset">Sunset Tours</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-nav-label">Surf Shop Working Hours</p>
+        <p>Monday - Friday: 7:00am-7:00pm<br />Saturday and Sunday: 7:00am-7:00pm</p>
+        <p class="footer-address">Santa Teresa, Costa Rica</p>
+        <a href="tel:+50683411141">+506 8341-1141</a>
+        <a href="tel:+50683091117">+506 8309-1117</a>
+        <a href="mailto:info@ticobrothers.com">info@ticobrothers.com</a>
+        <div class="footer-social">
+          <a href="https://instagram.com/tico_brothers_santa_teresa" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100071220813901" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://wa.me/message/TKN2QLAR6FG2B1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>Copyright &copy; 2026 Tico Brothers | All Rights Reserved</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms and Conditions</a>
+        </div>
+        <p class="footer-credit">Web Design by Diego Mendez</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('is-open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        navLinks.classList.remove('is-open');
+      });
+    });
+
+    // Scroll reveal — fade sections in as they enter the viewport
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // Map iframe lazy load — swap data-src → src when card enters viewport
+    const mapObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const iframe = entry.target.querySelector('iframe[data-src]');
+          if (iframe) {
+            iframe.src = iframe.dataset.src;
+            iframe.removeAttribute('data-src');
+          }
+          mapObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '200px' });
+    document.querySelectorAll('.location-map').forEach(el => mapObserver.observe(el));
+  </script>
+
+</body>
+</html>
