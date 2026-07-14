@@ -1155,28 +1155,19 @@ ul { list-style: none; }
   line-height: 1.5;
 }
 
-.booking-confirmation {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-  padding: 1rem 0;
+/* ─── BUTTON SPINNER ──────────────────────────────────────────── */
+.btn-spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: var(--white);
+  border-radius: 50%;
+  animation: btn-spin 700ms linear infinite;
 }
-.booking-confirmation svg { color: var(--cyan); }
-.booking-confirmation h2 {
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 400;
-  text-transform: uppercase;
-  color: var(--navy);
-}
-.booking-confirmation p {
-  color: var(--text-mid);
-  font-size: 1rem;
-  line-height: 1.6;
-  max-width: 40ch;
-  margin-bottom: .5rem;
+@keyframes btn-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .btn-spinner { animation-duration: 1400ms; }
 }
 
 /* ─── SCROLL REVEAL ───────────────────────────────────────────── */

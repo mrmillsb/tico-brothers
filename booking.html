@@ -93,20 +93,12 @@
             <p class="form-error" id="form-error" role="alert" hidden></p>
 
             <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-btn">
-              Request Booking
+              <span id="submit-btn-spinner" class="btn-spinner" hidden aria-hidden="true"></span>
+              <span id="submit-btn-label">Request Booking</span>
             </button>
 
-            <p class="form-note">This sends a booking request only. Payment instructions follow separately by email.</p>
+            <p class="form-note">We'll check availability, then take you straight to secure payment.</p>
           </form>
-
-          <div class="booking-confirmation" id="booking-confirmation" hidden>
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <h2>Booking request received!</h2>
-            <p>Check your email for payment instructions. We'll confirm your tour details shortly.</p>
-            <a href="index.html" class="btn btn-outline btn-lg">Back to Home</a>
-          </div>
 
         </div>
       </div>
@@ -186,12 +178,20 @@
     const BOOKING_WEBHOOK_URL = 'https://hook.us2.make.com/srigxv9a7d16ahehdf58n7xxvu5dq9cp';
     const form = document.getElementById('booking-form');
     const submitBtn = document.getElementById('submit-btn');
+    const submitBtnSpinner = document.getElementById('submit-btn-spinner');
+    const submitBtnLabel = document.getElementById('submit-btn-label');
     const errorEl = document.getElementById('form-error');
-    const confirmationEl = document.getElementById('booking-confirmation');
+
+    function setLoading(isLoading) {
+      submitBtn.disabled = isLoading;
+      submitBtnSpinner.hidden = !isLoading;
+      submitBtnLabel.textContent = isLoading ? 'Checking availability…' : 'Request Booking';
+    }
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       errorEl.hidden = true;
+      setLoading(true);
 
       const formData = new FormData(form);
       const payload = {
@@ -203,9 +203,6 @@
         customer_phone: formData.get('customer_phone'),
       };
 
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Submitting…';
-
       try {
         const res = await fetch(BOOKING_WEBHOOK_URL, {
           method: 'POST',
@@ -215,35 +212,28 @@
 
         if (!res.ok) throw new Error('Request failed');
 
-        // The webhook returns plain text "Accepted" on success, or a JSON
-        // body like {"status":"unavailable","message":"..."} when the
-        // requested date/tour combination can't be booked.
-        const raw = await res.text();
-        let rejection = null;
-        try {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.status && parsed.status !== 'ok' && parsed.status !== 'accepted') {
-            rejection = parsed.message || 'That date is unavailable. Please choose another date.';
-          }
-        } catch {
-          // Not JSON — treat as plain-text success ("Accepted").
+        // Webhook always returns JSON:
+        //   {"status":"success","payment_url":"https://..."} → redirect to pay
+        //   {"status":"unavailable","message":"..."}         → show message, let them retry
+        const data = await res.json();
+
+        if (data.status === 'success' && data.payment_url) {
+          window.location.href = data.payment_url;
+          return; // leaving the page — keep the loading state up
         }
 
-        if (rejection) {
-          errorEl.textContent = rejection;
+        if (data.status === 'unavailable') {
+          errorEl.textContent = data.message || 'That date is unavailable. Please choose another date.';
           errorEl.hidden = false;
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Request Booking';
+          setLoading(false);
           return;
         }
 
-        form.hidden = true;
-        confirmationEl.hidden = false;
+        throw new Error('Unexpected response');
       } catch (err) {
-        errorEl.textContent = 'Something went wrong sending your request. Please try again or contact us by WhatsApp.';
+        errorEl.textContent = 'Something went wrong. Please try again or contact us by WhatsApp.';
         errorEl.hidden = false;
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Request Booking';
+        setLoading(false);
       }
     });
   </script>
